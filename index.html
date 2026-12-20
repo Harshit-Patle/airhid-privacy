@@ -34,7 +34,7 @@
       padding: 24px 16px;
     }
     main {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
       background: var(--card);
       border: 1px solid var(--border);
@@ -63,56 +63,77 @@
     </p>
 
     <p>
-      AirHID is an offline Bluetooth Human Interface Device (HID) utility that lets an Android
-      phone act as a wireless keyboard, touchpad, and input-automation controller for your paired
-      computer. AirHID does <strong>not</strong> collect, store on external servers, sell, or share
-      any personal or device data.
+      AirHID is an Android Bluetooth Human Interface Device (HID) utility that lets your phone
+      act as a wireless keyboard, touchpad, and input-automation controller for your paired
+      computer. This policy explains what data AirHID handles, why it is collected, and how you
+      can delete your account and data.
     </p>
 
-    <h2>Data Collection and Sharing</h2>
+    <h2>1. Information We Collect</h2>
     <ul>
-      <li><strong>No internet access:</strong> AirHID does not request the Android <code>INTERNET</code> permission.</li>
-      <li><strong>No accounts or analytics:</strong> There are no logins, ads, crash-reporting services, trackers, or third-party SDKs embedded in the app.</li>
-      <li><strong>Direct local Bluetooth only:</strong> Keyboard and mouse HID reports travel solely over your local Bluetooth connection directly to the computer you pair with.</li>
+      <li><strong>Account &amp; Authentication Data (Firebase Authentication):</strong> When you create an account or sign in, Firebase processes your account identifiers (such as your email address and Firebase user ID / UID) and authentication credentials or tokens to sign you in and manage your active session.</li>
+      <li><strong>Session Management Data:</strong> Basic session metadata (such as authentication token timestamps and active session/device status) used to keep you signed in, revoke compromised sessions, or enforce account session rules.</li>
+      <li><strong>Purchase &amp; Entitlement Status:</strong> If you purchase paid features or subscriptions, AirHID stores your plan status and purchase/transaction reference associated with your account. Payment card or UPI/bank details are processed by the payment provider (such as Google Play Billing) and are <strong>not</strong> collected or stored directly by AirHID.</li>
+      <li><strong>On-Device Preferences:</strong> App settings (toggles, timing presets, layout preferences, and custom automation text payloads) are stored locally on your device using Android <code>SharedPreferences</code>.</li>
+      <li><strong>Bluetooth HID Input:</strong> Keyboard and mouse HID reports travel solely over your local Bluetooth connection directly to your paired computer and are not logged or uploaded to our servers.</li>
     </ul>
 
-    <h2>Local On-Device Storage</h2>
-    <p>
-      AirHID saves your app preferences (such as toggles, timing presets, keyboard layout choice,
-      and any custom text payload you enter for input automation) locally on your device using
-      Android <code>SharedPreferences</code>. This data never leaves your phone and is permanently
-      removed if you clear the app&rsquo;s storage or uninstall AirHID.
-    </p>
-
-    <h2>Permissions Used</h2>
+    <h2>2. How We Use Information</h2>
     <ul>
-      <li><strong>Bluetooth</strong> (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_ADVERTISE</code>, <code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, and legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android 11 and lower): Required solely to pair with and send HID keyboard/mouse reports to your computer. Bluetooth scanning is never used to infer your location.</li>
+      <li>Authenticate your account and maintain or revoke active login sessions.</li>
+      <li>Verify and sync paid feature access / subscription entitlements.</li>
+      <li>Respond to support or account-deletion requests.</li>
+    </ul>
+
+    <h2>3. Third-Party Services &amp; Data Sharing</h2>
+    <p>
+      AirHID does <strong>not</strong> sell your personal data or show third-party ads. Data is
+      processed only by service providers required to operate the app&rsquo;s core account and
+      billing features:
+    </p>
+    <ul>
+      <li><strong>Google Firebase</strong> (Authentication &amp; backend session management): <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+      <li><strong>Payment Processing (e.g., Google Play Billing):</strong> Handles checkout, receipts, and payment credentials under its own privacy terms.</li>
+    </ul>
+    <p>All network communication with these services is encrypted in transit (HTTPS/TLS).</p>
+
+    <h2>4. Permissions Used</h2>
+    <ul>
+      <li><strong>Internet &amp; Network State</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): Required for Firebase authentication, session verification, and purchase/entitlement checks.</li>
+      <li><strong>Bluetooth</strong> (<code>BLUETOOTH_CONNECT</code>, <code>BLUETOOTH_ADVERTISE</code>, <code>BLUETOOTH_SCAN</code> with <code>neverForLocation</code>, and legacy <code>BLUETOOTH</code> / <code>BLUETOOTH_ADMIN</code> on Android 11 and lower): Required to pair with and send HID keyboard/mouse reports to your computer. Bluetooth scanning is never used for location tracking.</li>
       <li><strong>Foreground Service</strong> (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_CONNECTED_DEVICE</code>): Keeps the active Bluetooth HID connection running when you switch apps or lock your screen.</li>
-      <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): Shows the ongoing connection status notification and quick START/STOP controls.</li>
+      <li><strong>Notifications</strong> (<code>POST_NOTIFICATIONS</code>): Displays the ongoing connection status notification and START/STOP controls.</li>
       <li><strong>Wake Lock</strong> (<code>WAKE_LOCK</code>): Keeps the CPU awake only during active automated input runs.</li>
     </ul>
 
-    <h2>External Links</h2>
+    <h2>5. Data Retention &amp; Account Deletion</h2>
     <p>
-      Tapping the Privacy Policy link inside AirHID opens this page in your device&rsquo;s default
-      web browser. AirHID itself makes no network requests.
+      Account, session, and entitlement data are retained while your account remains active. You
+      can permanently delete your AirHID account and associated personal data at any time through
+      the app or via our web deletion page:
+      <a href="./delete-account.html">Delete Your AirHID Account</a>.
+    </p>
+    <p>
+      On-device preferences in <code>SharedPreferences</code> are deleted when you clear app
+      storage or uninstall AirHID. Minimal billing or transaction records may be retained where
+      required by tax, accounting, or payment-provider obligations.
     </p>
 
-    <h2>Children&rsquo;s Privacy</h2>
+    <h2>6. Children&rsquo;s Privacy</h2>
     <p>
-      Because AirHID collects no personal data, it does not knowingly collect personal information
-      from anyone, including children.
+      AirHID is not directed at children under 13 (or the minimum age required in your region)
+      and we do not knowingly collect personal data from children.
     </p>
 
-    <h2>Changes to This Policy</h2>
+    <h2>7. Changes to This Policy</h2>
     <p>
-      If AirHID&rsquo;s features or data practices change in a future update, this page will be
-      updated and the effective date above will be revised before those changes apply.
+      When AirHID&rsquo;s features, sign-in providers, or payment integrations change before or
+      after release, this policy will be updated along with its effective date.
     </p>
 
-    <h2>Contact</h2>
+    <h2>8. Contact</h2>
     <p>
-      For questions about this Privacy Policy, email
+      For privacy or data requests, contact
       <a href="mailto:harshitpatle585@gmail.com">harshitpatle585@gmail.com</a>.
     </p>
   </main>

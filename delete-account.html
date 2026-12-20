@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Account — AirHID</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #4f46e5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --card: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #818cf8;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.55rem; }
+    h2 { margin: 22px 0 8px; font-size: 1.1rem; }
+    p, li { font-size: 0.96rem; }
+    ol, ul { padding-left: 20px; margin: 8px 0; }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 18px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.85em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Delete Your AirHID Account</h1>
+    <p class="meta">
+      App: AirHID (<code>com.airhid.app</code>) &bull;
+      Developer: Harshit Patle &bull;
+      <a href="./index.html">Back to Privacy Policy</a>
+    </p>
+
+    <p>
+      You can permanently delete your AirHID account and associated user data directly inside
+      the app or by submitting an email request below.
+    </p>
+
+    <h2>Option 1: Delete Inside the App</h2>
+    <ol>
+      <li>Open <strong>AirHID</strong> while signed into your account.</li>
+      <li>Tap the <strong>Account / Info (<code>i</code>)</strong> button in the top header.</li>
+      <li>Select <strong>Delete Account</strong> and confirm (you may be asked to sign in again to verify ownership).</li>
+    </ol>
+
+    <h2>Option 2: Request Deletion by Email</h2>
+    <p>
+      If you have already uninstalled AirHID or cannot access the app, email
+      <a href="mailto:harshitpatle585@gmail.com?subject=AirHID%20Account%20Deletion%20Request">harshitpatle585@gmail.com</a>
+      from the email address linked to your AirHID account with the subject
+      <strong>AirHID Account Deletion Request</strong>. Requests are processed within
+      <strong>7 days</strong> after verifying account ownership.
+    </p>
+
+    <h2>What Gets Deleted</h2>
+    <ul>
+      <li>Your Firebase Authentication account (email address, user ID, and sign-in credentials).</li>
+      <li>Active session records and device session tokens stored for your account.</li>
+      <li>Account-linked app preferences or entitlement records stored in our backend.</li>
+    </ul>
+
+    <h2>What May Be Retained</h2>
+    <ul>
+      <li><strong>Payment/transaction records:</strong> Purchase receipts or billing records held by Google Play or the payment processor, or minimal transaction logs required for tax, fraud-prevention, or legal compliance.</li>
+      <li><strong>On-device data:</strong> Local settings in <code>SharedPreferences</code> stay on your phone until you clear app storage or uninstall AirHID.</li>
+    </ul>
+  </main>
+</body>
+</html>
